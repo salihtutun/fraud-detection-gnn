@@ -54,4 +54,7 @@ type | **Labels Positive** | **Labels Negative**
 
 ![ROC](./output/roc_curve.png)
 
+---
+
+> Maintained by [Salih Tutun, PhD](https://github.com/salihtutun) · [Cobsmind](https://cobsmind.com/en/) · [WashU Olin](https://olin.wustl.edu)
 
